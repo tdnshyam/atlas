@@ -1,0 +1,17 @@
+{
+  "client_id": "https://shyamwkto.github.io/atlas/.well-known/oauth/client-metadata.json",
+  "client_name": "WorkatoMCP",
+  "client_uri": "https://www.workato.com",
+  "redirect_uris": [
+    "https://www.workato.com/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
