@@ -1,5 +1,5 @@
 {
-  "client_id": "https://shyamwkto.github.io/atlas/.well-known/oauth/client-metadata.json",
+  "client_id": "https://shyamwkto.github.io/atlas/client-metadata.json",
   "client_name": "WorkatoMCP",
   "client_uri": "https://www.workato.com",
   "redirect_uris": [
